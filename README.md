@@ -30,7 +30,7 @@ A package to demonstrate a simple differential drive robot simulation in Gazebo 
 4. Launch the simulation:
 
     ```bash
-    ros2 launch diff_drive_sim diff_drive_sim.launch.py
+    ros2 launch diff_drive_sim gazebo_sim.launch.py
     ```
 
 5. To Move the robot, run the following commands in 2 separate terminals:
