@@ -133,8 +133,8 @@
     <!-- Plugins to control wheel joints using topics -->
     <gazebo>
         <plugin
-            filename="libignition-gazebo-joint-controller-system.so"
-            name="ignition::gazebo::systems::JointController">
+            filename="gz-sim-joint-controller-system"
+            name="gz::sim::systems::JointController">
             <joint_name>left_wheel_joint</joint_name>
             <topic>left_wheel/cmd_vel</topic>
         </plugin>
@@ -142,8 +142,8 @@
 
     <gazebo>
         <plugin
-            filename="libignition-gazebo-joint-controller-system.so"
-            name="ignition::gazebo::systems::JointController">
+            filename="gz-sim-joint-controller-system"
+            name="gz::sim::systems::JointController">
             <joint_name>right_wheel_joint</joint_name>
             <topic>right_wheel/cmd_vel</topic>
         </plugin>
